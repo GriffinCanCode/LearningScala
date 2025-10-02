@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package scraper;
+
+service Scraper {
+  rpc ScrapePage(ScrapeRequest) returns (ScrapeResponse);
+  rpc BatchScrape(BatchScrapeRequest) returns (BatchScrapeResponse);
+}
+
+message ScrapeRequest {
+  string url = 1;
+  string selector = 2;
+}
+
+message ScrapeResponse {
+  repeated string data = 1;
+  int64 timestamp = 2;
+  bool success = 3;
+  string error = 4;
+}
+
+message BatchScrapeRequest {
+  repeated string urls = 1;
+  string selector = 2;
+}
+
+message BatchScrapeResponse {
+  repeated ScrapeResponse results = 1;
+}
+

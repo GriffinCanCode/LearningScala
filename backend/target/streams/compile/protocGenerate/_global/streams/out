@@ -1,0 +1,4 @@
+[debug] Invalidating cache (input changed)
+[info] Compiling 1 protobuf files to /Users/griffinstrier/projects/scrapd/backend/target/scala-2.13/src_managed/main/scalapb
+[debug] protoc options:
+[debug] Compiling schema /Users/griffinstrier/projects/scrapd/backend/rust-scraper/proto/scraper.proto

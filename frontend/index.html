@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScrapD - Web Scraping Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 ScrapD</h1>
+            <p>High-Performance Web Scraping</p>
+        </header>
+
+        <main>
+            <div class="scrape-form">
+                <h2>Single Page Scrape</h2>
+                <input type="text" id="url" placeholder="Enter URL (e.g., https://example.com)" />
+                <input type="text" id="selector" placeholder="CSS Selector (e.g., .price, h1, div.content)" />
+                <button onclick="scrapeSingle()">Scrape</button>
+            </div>
+
+            <div class="scrape-form">
+                <h2>Batch Scrape</h2>
+                <textarea id="urls" placeholder="Enter URLs (one per line)"></textarea>
+                <input type="text" id="batch-selector" placeholder="CSS Selector" />
+                <button onclick="scrapeBatch()">Batch Scrape</button>
+            </div>
+
+            <div class="results" id="results">
+                <h2>Results</h2>
+                <div id="output" class="output">Run a scrape to see results...</div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

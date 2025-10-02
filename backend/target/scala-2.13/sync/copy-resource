@@ -1,0 +1,1 @@
+[[{"${BASE}/rust-scraper/proto/scraper.proto":["${BASE}/target/scala-2.13/classes/scraper.proto"]},{"${BASE}/target/scala-2.13/classes/scraper.proto":["${BASE}/rust-scraper/proto/scraper.proto"]}],{"${BASE}/rust-scraper/proto/scraper.proto":{"file":"file:///Users/griffinstrier/projects/scrapd/backend/rust-scraper/proto/scraper.proto","lastModified":1759380077870}}]
